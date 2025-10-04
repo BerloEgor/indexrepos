@@ -1,3 +1,16 @@
 .right-polis{
     text-align: right;
 }
+.center {
+    text-align: center;
+}
+.right {
+    text-align: right;
+}
+.justify {
+    text-align: justify;
+}
+.little{
+    list-style-type: none;
+    padding-left: 40px;
+}
